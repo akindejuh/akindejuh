@@ -15,6 +15,5 @@ involvement. I am all about solving complex technical problems and delivering hi
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=akindejuh&theme=one_dark_pro&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=akindejuh&theme=one_dark_pro&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=akindejuh&theme=one_dark_pro&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
