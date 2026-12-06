@@ -2,7 +2,7 @@
 
 **Lead Software Engineer at [Benmore Technologies](https://benmore.tech) · Founder of [Wòjú](https://usewoju.com)**
 
-I build mobile, web and backend products end to end, and I ship them fast. I've shipped production software for fintech, AI and consumer products for 5+ years, including **15+ apps on the App Store and Google Play** used by **3M+ people**.
+I build mobile, web and backend products end to end, and I ship them fast. I've shipped production software for fintech, AI and consumer products for 4+ years, including **15+ apps on the App Store and Google Play** used by **3M+ people**.
 
 **How I build:** I treat AI agents as my engineering team. I write the spec, agents write the code, and I review every diff by hand before it ships. That's how one engineer takes a product from an empty repo to production in days without lowering the bar.
 
