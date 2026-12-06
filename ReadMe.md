@@ -6,7 +6,7 @@ I build mobile, web and backend products end to end, and I ship them fast. I've 
 
 **How I build:** I treat AI agents as my engineering team. I write the spec, agents write the code, and I review every diff by hand before it ships. That's how one engineer takes a product from an empty repo to production in days without lowering the bar.
 
-> Most of my work lives in private client repos, so this profile shows only a slice of it. I've made **2,800+ contributions across 80+ repositories since 2022**.
+> Most of my work lives in private client repos, so this profile shows only a slice of it. I've made **5,600+ contributions since 2022**, including 783 commits from my Lendsqr work account ([@gbemiga2540](https://github.com/gbemiga2540)).
 
 ---
 
