@@ -19,7 +19,7 @@ I build mobile, web and backend products end to end, and I ship them fast. I've 
   - Built with Go, PostgreSQL, WebSockets, WebRTC, Next.js and React Native; the server referees every game.
 - **[Benmore Technologies](https://benmore.tech)** (Lead Software Engineer)
   - I lead client delivery: architecture, code review, releases, and our AI-agent workflow (custom agent skills and review gates).
-  - Built **eVillage**, and **GO-180**, a veteran transition platform with 25+ modules.
+  - Built **GO-180**, a veteran transition platform with 25+ modules, and was lead engineer on **eVillage**.
   - Migrated it from Heroku to **AWS** with zero-downtime CI/CD, cutting hosting costs by **58%**.
 
 ### 🏦 Previously
