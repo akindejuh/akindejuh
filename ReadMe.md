@@ -2,7 +2,7 @@
 
 **Lead Software Engineer at [Benmore Technologies](https://benmore.tech) · Founder of [Wòjú](https://usewoju.com)**
 
-I build mobile, web and backend products end to end, and I ship them fast. I've shipped production software for fintech, AI and consumer products for 4+ years, including **15+ apps on the App Store and Google Play** used by **3M+ people**.
+I build mobile, web and backend products end to end, and I ship them fast. I've shipped production software for fintech, AI and consumer products for 5 years, including **15+ apps on the App Store and Google Play** used by **3M+ people**.
 
 **How I build:** I treat AI agents as my engineering team. I write the spec, agents write the code, and I review every diff by hand before it ships. That's how one engineer takes a product from an empty repo to production in days without lowering the bar.
 
@@ -19,7 +19,7 @@ I build mobile, web and backend products end to end, and I ship them fast. I've 
   - Built with Go, PostgreSQL, WebSockets, WebRTC, Next.js and React Native; the server referees every game.
 - **[Benmore Technologies](https://benmore.tech)** (Lead Software Engineer)
   - I lead client delivery: architecture, code review, releases, and our AI-agent workflow (custom agent skills and review gates).
-  - Built **GO-180**, a veteran transition platform with 25+ modules.
+  - Built **eVillage**, and **GO-180**, a veteran transition platform with 25+ modules.
   - Migrated it from Heroku to **AWS** with zero-downtime CI/CD, cutting hosting costs by **58%**.
 
 ### 🏦 Previously
