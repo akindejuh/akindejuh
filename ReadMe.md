@@ -46,7 +46,8 @@ I build mobile, web and backend products end to end, and I ship them fast. I've 
 
 ### 🎓 Education
 
-B.Tech Software Engineering, **First Class Honours (4.68/5.00)**, Federal University of Technology, Akure (2026)
+B.Tech Software Engineering, **First Class Honours (4.68/5.00)**, Federal University of Technology, Akure (2026)  
+Graduate Member, Computer Professionals (Registration Council of Nigeria), **GMCPN**
 
 ---
 
